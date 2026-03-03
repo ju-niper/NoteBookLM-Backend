@@ -1,0 +1,33 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+alembic
+pydantic-settings
+python-multipart
+python-dotenv
+
+# LangChain / LangGraph
+langchain
+langchain-openai
+langchain-community
+langchain-pinecone
+langgraph
+
+# Pinecone
+pinecone
+
+# Document loaders
+pypdf
+python-docx
+python-pptx
+openpyxl
+docx2txt
+
+# Web search
+ddgs
+beautifulsoup4
+
+# Utilities
+httpx
+aiofiles
