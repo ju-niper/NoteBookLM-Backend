@@ -15,7 +15,7 @@ langchain-pinecone
 langgraph
 
 # Pinecone
-pinecone
+pinecone==6.0.2
 
 # Document loaders
 pypdf
